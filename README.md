@@ -1,44 +1,19 @@
-# Shai Gilgeous-Alexander Tanıtım Sayfası
+# Shai Gilgeous-Alexander · Oyuncu profili
 
-Bu proje, Shai Gilgeous-Alexander hakkında hazırlanmış basit ve responsive bir web sayfasıdır. Sayfa HTML, CSS ve Bootstrap kullanılarak oluşturulmuştur.
+Basketbolda tempo, denge ve karar verme üzerine kısa bir oyuncu incelemesi. [Mobil görünüm](mobile.jpg) · [NBA oyuncu profili](https://www.nba.com/player/1628983/shai-gilgeous-alexander)
 
-## Kullanılan Teknolojiler
+![Oyuncu profili ve fotoğraf galerisi](preview.jpg)
 
-- HTML5
-- CSS3
-- Bootstrap 5
-- Bootstrap Icons
+## Galeriyi deneyin
 
-## Sayfa İçeriği
+Galeriye Tab ile odaklanın ve klavyenin sağ veya sol ok tuşlarına basın. İlk fotoğraftan geriye gittiğinizde son fotoğraf açılır. Telefonda görselin üzerindeki düğmeleri kullanabilirsiniz.
 
-Projede aşağıdaki bölümler bulunmaktadır:
+## Uygulama
 
-- Responsive navbar
-- Bootstrap carousel / slider
-- Oyuncu bilgi kartları
-- Öne çıkan özellikler bölümü
-- Shai Gilgeous-Alexander hakkında tanıtım yazısı
-- NBA oyuncu profiline yönlendiren buton
-- Footer alanı
-- Sosyal medya ikonları
-- İletişim bilgileri
+- [HTML](index.html) içindeki profil, galeri ve oyun incelemesi ayrı bölümler halinde düzenlendi.
+- [CSS Grid ve clamp](style.css) ile başlık boyutu ve sütunlar ekran genişliğine uyum sağlar.
+- [JavaScript](gallery.js) aynı gezinme işlevini klavye ve düğmeler için kullanır. Görsel sayacı ekran okuyuculara duyurulur.
 
-## Özellikler
+İlk Bootstrap çalışmamı bağımlılıksız HTML, CSS ve JavaScript ile yeniden düzenledim. Projeyi yerelde denemek için depoyu indirip index.html dosyasını açın.
 
-- Mobil uyumlu tasarım
-- Hamburger menü desteği
-- Kayan görsel slider
-- Bootstrap kart yapısı
-- İkon destekli footer
-- Harici bağlantı butonu
-
-## Dosya Yapısı
-
-```text
-proje-klasoru/
-│
-├── index.html
-└── foto/
-    ├── sga1.jpg
-    ├── sga2.jpg
-    └── sga3.jpg
+Bağımsız bir taraftar projesidir. Fotoğrafların hakları ilgili hak sahiplerine aittir.
