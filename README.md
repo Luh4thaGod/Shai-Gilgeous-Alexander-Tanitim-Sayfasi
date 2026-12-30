@@ -1,6 +1,6 @@
 # Shai Gilgeous-Alexander · Oyuncu profili
 
-Basketbolda tempo, denge ve karar verme üzerine kısa bir oyuncu incelemesi. [Mobil görünüm](mobile.jpg) · [NBA oyuncu profili](https://www.nba.com/player/1628983/shai-gilgeous-alexander)
+Basketbolda tempo, denge ve karar verme üzerine kısa bir oyuncu incelemesi. [Canlı demo](https://luh4thagod.github.io/Shai-Gilgeous-Alexander-Tanitim-Sayfasi/) · [Mobil görünüm](mobile.jpg) · [NBA oyuncu profili](https://www.nba.com/player/1628983/shai-gilgeous-alexander)
 
 ![Oyuncu profili ve fotoğraf galerisi](preview.jpg)
 
@@ -17,3 +17,4 @@ Galeriye Tab ile odaklanın ve klavyenin sağ veya sol ok tuşlarına basın. İ
 İlk Bootstrap çalışmamı bağımlılıksız HTML, CSS ve JavaScript ile yeniden düzenledim. Projeyi yerelde denemek için depoyu indirip index.html dosyasını açın.
 
 Bağımsız bir taraftar projesidir. Fotoğrafların hakları ilgili hak sahiplerine aittir.
+
